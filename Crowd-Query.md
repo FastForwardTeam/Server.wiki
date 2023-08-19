@@ -18,7 +18,7 @@
 To query the crowd bypass server for a url, send an `application/x-www-form-urlencoded` **POST** request with the domain and path to `crowd.fastforward.team/crowd/query_v1`
 
 ## Example
-Query for "https://shortlinksite.example/9njv3", send the POST request `domain=shortlinksite.example&path=9njv3`
+To query for "https://shortlinksite.example/9njv3", send the POST request `domain=shortlinksite.example&path=9njv3` to `crowd.fastforward.team/crowd/query_v1`
 
 This will return text/plain response `asitenotrelatedtopiracy.example`
 
